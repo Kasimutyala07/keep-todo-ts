@@ -16,7 +16,7 @@ body {
     height: 65px;
     display: flex;
     align-items: center;
-    padding: 0 25px;
+    padding:  25px;
     border-bottom: 1px solid #dadce0;
     background-color: white;
     gap: 80px;
@@ -68,7 +68,19 @@ body {
     min-height: calc(100vh - 65px);
     padding-top: 20px;
 }
+.sidebar-item {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
 
+.sidebar-item:hover {
+    background-color: red;
+    border-radius: 0 25px 25px 0;
+}
+.sidebar-item.active {
+    background-color: #feefc3;
+    border-radius: 0 25px 25px 0;
+}
 .sidebar-item {
     display: flex;
     align-items: center;
@@ -80,12 +92,9 @@ body {
 }
 
 .sidebar-item:hover {
-    background-color: #f1f3f4;
+    background-color: red;
 }
 
-.sidebar-item.active {
-    background-color: #feefc3;
-}
 
 .sidebar-item p {
     margin: 0;
@@ -217,4 +226,13 @@ button:hover {
 
 .task-card:nth-child(4n + 4) {
     background-color: #e4e4f8;
+}
+.sidebar-item {
+    cursor: pointer !important;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar-item:hover {
+    background-color: #fff4cf !important;
+    border-radius: 0 25px 25px 0;
 }
